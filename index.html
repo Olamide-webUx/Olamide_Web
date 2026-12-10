@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- This line makes the site responsive on mobile - never remove it! -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Olamide | Frontend Developer</title>
+  <meta name="description" content="Portfolio of Olamide, a frontend developer learning HTML, CSS and JavaScript.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- LINK TO CSS FILE -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar">
+    <a href="#home" class="logo">Ola<span>mide</span></a>
+
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#about" class="nav-link">About Me</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="nav-btn">Contact Me</a>
+
+    <!-- Hamburger button - shows on mobile only -->
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="home">
+    <div class="hero-text">
+      <p class="hello">Hi there 👋, I'm</p>
+      <h1 class="name">Olamide</h1>
+      <p class="tagline">Aspiring Frontend Developer learning <span>HTML</span>, <span>CSS</span> &amp; <span>JavaScript</span></p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-solid">View My Projects</a>
+        <a href="#about" class="btn btn-outline">About Me</a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="photo-ring">
+        <!-- 👇 Replace "profile.jpg" with your own photo file name -->
+        <img src="WhatsApp Image 2026-12-04 at 04.05.39.jpeg" alt="Photo of Olamide">
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ PROJECTS — 4 CARDS ============ -->
+  <section id="projects" class="section">
+    <h2 class="section-title">My Projects</h2>
+    <p class="section-sub">4 spots reserved — I'll update each card as I build real projects</p>
+
+    <div class="projects-grid">
+
+      <!-- CARD 1 👇 replace this card when project 1 is done -->
+      <article class="project-card">
+        <div class="project-thumb">🚧</div>
+        <h3>Project One</h3>
+        <p>Coming soon — my first HTML &amp; CSS project will be displayed here.</p>
+        <a href="#" class="btn btn-small">View Project</a>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="project-card">
+        <div class="project-thumb">🚧</div>
+        <h3>Project Two</h3>
+        <p>Coming soon — a JavaScript project will live in this card.</p>
+        <a href="#" class="btn btn-small">View Project</a>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="project-card">
+        <div class="project-thumb">🚧</div>
+        <h3>Project Three</h3>
+        <p>Coming soon — a responsive website project will go here.</p>
+        <a href="#" class="btn btn-small">View Project</a>
+      </article>
+
+      <!-- CARD 4 -->
+      <article class="project-card">
+        <div class="project-thumb">🚧</div>
+        <h3>Project Four</h3>
+        <p>Coming soon — my biggest project yet will be added here.</p>
+        <a href="#" class="btn btn-small">View Project</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section section-alt">
+    <h2 class="section-title">My Skills</h2>
+    <p class="section-sub">The technologies I'm learning right now</p>
+
+    <div class="skills-grid">
+      <article class="skill-card">
+        <div class="skill-icon">&lt;/&gt;</div>
+        <h3>HTML</h3>
+        <p>Structuring web pages with semantic HTML5.</p>
+        <div class="bar"><div class="bar-fill" data-width="80%"></div></div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-icon">{ }</div>
+        <h3>CSS</h3>
+        <p>Styling and responsive layouts with modern CSS.</p>
+        <div class="bar"><div class="bar-fill" data-width="65%"></div></div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <p>Adding interactivity and dynamic behavior.</p>
+        <div class="bar"><div class="bar-fill" data-width="40%"></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-sub">My journey into web development</p>
+
+    <div class="about-box">
+      <p>I'm <strong>Olamide</strong>, an aspiring frontend developer from Nigeria 🇳🇬. My journey started with a simple question — <em>"how do websites work?"</em> — and that curiosity turned into a real passion for building things on the web.</p>
+      <br>
+      <p>Right now I'm mastering the fundamentals: <strong>HTML</strong> for structure, <strong>CSS</strong> for beautiful styling, and <strong>JavaScript</strong> for interactivity. This very portfolio is one of my practice projects — and it will keep improving as I grow.</p>
+      <br>
+      <a href="#contact" class="btn btn-solid">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section section-alt">
+    <h2 class="section-title">Contact Me</h2>
+    <p class="section-sub">Feedback or advice for a beginner? I'd love to hear from you!</p>
+
+    <!-- To make this form actually send emails: sign up free at formspree.io
+         and replace YOUR_FORM_ID below. Then in script.js delete the
+         event.preventDefault() line. -->
+    <form class="contact-form" id="contactForm" action="https://formspree.io/f/myejkjvv" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn btn-solid btn-full">Send Message</button>
+      <p class="form-msg" id="formMsg"></p>
+    </form>
+    <div class="quick-contact">
+                    <p class="contact-or">Prefer to reach out directly?</p>
+            <div class="contact-links">
+                        <!-- WhatsApp Link -  -->
+                        <a href="https://wa.me/2348168565302" class="contact-link whatsapp" target="_blank">
+                            <img src="1e34895932f3f12fecd7916eea02fda1.jpg" alt="WhatsApp" class="contact-img">
+                            <span class="text">WhatsApp Me</span>
+                        </a>
+                        
+                        <!-- Email Link -  -->
+                        <a href="mailto:oladipupotoheeb005@gmail.com" class="contact-link email">
+                            <img src="87f283f6f4421980f74e9dd572216854.jpg" alt="Email" class="contact-img">
+                            <span class="text">Email Me</span>
+                        </a>
+                    
+            </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <a href="#home" class="logo">Ola<span>mide</span></a>
+
+    <p class="footer-note">Built with HTML, CSS &amp; JS while learning<br>© 2026 Olamide. All Rights Reserved.</p>
+  </footer>
+
+  <!-- LINK TO JAVASCRIPT FILE -->
+  <script src="script.js"></script>
+</body>
+</html>
